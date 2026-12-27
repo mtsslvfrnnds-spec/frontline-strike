@@ -1,0 +1,2 @@
+{ "appId": "com.frontlinestrike.game", "appName": "Frontline Strike", "webDir": "www",
+  "plugins": { "CapacitorUpdater": { "autoUpdate": false, "statsUrl": "" } } }
