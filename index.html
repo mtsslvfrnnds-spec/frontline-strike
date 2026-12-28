@@ -932,7 +932,7 @@ window.FS_SecurityGuard = (() => {
     m4a1:    { name: 'M4A1',    dmg: 44, cd: 12, speed: 25, clip: 30, reserve: 90,  spread: .02,  reload: 95,  pellets: 1, life: 68, rarity: 'rara', weightFactor: .72, mob: .94, recoil: .014, info: '5.56mm · equilibrada · boa precisão · peso médio-alto' },
     famas:   { name: 'FAMAS',   dmg: 40, cd: 32, speed: 24, clip: 25, reserve: 100, spread: .028, reload: 100, pellets: 1, life: 62, rarity: 'rara', weightFactor: .72, mob: .94, recoil: .022, burst: 3, info: '5.56mm · rajada de 3 · recuo médio · peso médio-alto' },
     katana:  { name: 'Katana',  dmg: 55, cd: 22, speed: 0,  clip: 1,  reserve: 0,   spread: 0,    reload: 1,   pellets: 0, life: 0, range: 82, melee: true, rarity: 'epica', weightFactor: .9, mob: 1.12, info: 'Corpo a corpo rápida' },
-    rpg:     { name: 'RPG',     dmg: 95, cd: 60, speed: 13, clip: 1,  reserve: 4,   spread: 0,    reload: 130, pellets: 1, life: 180, radius: 150, weightFactor: .55, mob: .86, rarity: 'epica' }
+    rpg:     { name: 'RPG',     dmg: 95, cd: 60, speed: 13, clip: 1,  reserve: 4,   spread: 0,    reload: 130, pellets: 1, life: 180, radius: 150, weightFactor: .55, mob: .86, rarity: 'epica' },
     flamethrower: { name: 'Lança-Chamas Vulcânico', dmg: 6, cd: 2, speed: 8, clip: 100, reserve: 200, spread: 0.15, reload: 120, pellets: 1, life: 25, radius: 0, weightFactor: 0.7, mob: 0.92, rarity: 'epica', continuous: true, burn: true },
     sawlauncher: { name: 'Lança-Serras Cristalino', dmg: 35, cd: 25, speed: 14, clip: 8, reserve: 24, spread: 0, reload: 90, pellets: 1, life: 120, radius: 0, weightFactor: 0.75, mob: 0.95, rarity: 'lendaria', bounce: true },
   };
@@ -5253,6 +5253,7 @@ const Game = (() => {
 })();
 </script>
 <style>[data-modal="gchatModal"]{display:none!important}</style>
+<style>
 :root {
   --slate: #0f1419;
   --panel: rgba(28, 36, 46, 0.92);
@@ -5263,6 +5264,7 @@ const Game = (() => {
   --shadow: 0 12px 32px #0008, inset 0 0 0 1px #fff2;
   --chamfer: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
 }
+</style>
 <script>
 // v0.8: o botão CHAT de baixo abre o chat global, agora pelo servidor.
 (() => {
@@ -5323,6 +5325,7 @@ const Game = (() => {
   box.querySelector('button').onclick = () => { v = { ...base }; store(); };
   apply();
 })();
+</script>
 
 
 <script>
